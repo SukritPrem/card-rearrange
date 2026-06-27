@@ -43,6 +43,48 @@ java -jar target/card-rearrange-1.0-SNAPSHOT.jar
 
 The program will start and continuously watch for `Configuration.xml` in the `Input/` folder.
 
+## Testing
+
+Run all unit tests:
+
+```bash
+mvn test
+```
+
+Run a specific test class:
+
+```bash
+mvn test -Dtest=CardRearrangeServiceTest
+mvn test -Dtest=ConfigurationReaderTest
+mvn test -Dtest=JsonProcessingTest
+```
+
+Run a specific nested test group:
+
+```bash
+mvn test -Dtest="CardRearrangeServiceTest\$DateConversionTest"
+mvn test -Dtest="CardRearrangeServiceTest\$EdgeCaseTest"
+```
+
+### Test Summary (59 tests)
+
+| Test Class | Tests | Description |
+|---|---|---|
+| `CardRearrangeServiceTest` | 36 | Core transformation logic — sample data, grouping, balance summing, sorting, date conversion, edge cases (null/empty/invalid inputs), and merge outputs (Mode 2) |
+| `ConfigurationReaderTest` | 13 | XML parsing — standard config, thread clamping (min/max), invalid mode, whitespace handling, non-numeric values, malformed XML, defaults |
+| `JsonProcessingTest` | 5 | End-to-end JSON integration — full pipeline, extra fields, empty cards, output key format, round-trip serialization |
+
+### Edge Cases Covered
+
+- Null or empty input data
+- Cards with missing or blank required fields (skipped gracefully)
+- Non-numeric balance values (card skipped)
+- Invalid date formats (wrong length, non-numeric, invalid day/month)
+- All cards invalid (returns empty output)
+- Null entries in card list
+- Merge with null or empty output lists
+- Configuration with out-of-range thread count or invalid mode
+
 ## How It Works
 
 1. Place one or more `.json` input files into the `Input/` folder.

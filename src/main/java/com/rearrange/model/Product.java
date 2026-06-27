@@ -8,6 +8,8 @@ public class Product {
     private String totalBalance;
     private List<CardDetail> details;
 
+    public Product() {}
+
     public Product(String name, String totalBalance, List<CardDetail> details) {
         this.name = name;
         this.totalBalance = totalBalance;

@@ -7,6 +7,8 @@ public class OutputData {
     private int accountTotal;
     private List<Account> accounts;
 
+    public OutputData() {}
+
     public OutputData(int accountTotal, List<Account> accounts) {
         this.accountTotal = accountTotal;
         this.accounts = accounts;

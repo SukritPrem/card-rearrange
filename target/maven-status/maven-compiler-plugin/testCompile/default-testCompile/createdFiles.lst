@@ -1,0 +1,10 @@
+com/rearrange/service/CardRearrangeServiceTest$EdgeCaseTest.class
+com/rearrange/JsonProcessingTest.class
+com/rearrange/service/CardRearrangeServiceTest$SortingTest.class
+com/rearrange/service/CardRearrangeServiceTest$BalanceTest.class
+com/rearrange/service/CardRearrangeServiceTest$SampleDataTest.class
+com/rearrange/service/CardRearrangeServiceTest$GroupingTest.class
+com/rearrange/service/ConfigurationReaderTest.class
+com/rearrange/service/CardRearrangeServiceTest$MergeOutputsTest.class
+com/rearrange/service/CardRearrangeServiceTest$DateConversionTest.class
+com/rearrange/service/CardRearrangeServiceTest.class

@@ -10,6 +10,8 @@ public class CardDetail {
     @JsonProperty("expire-date")
     private String expireDate;
 
+    public CardDetail() {}
+
     public CardDetail(String cardNumber, String balance, String expireDate) {
         this.cardNumber = cardNumber;
         this.balance = balance;

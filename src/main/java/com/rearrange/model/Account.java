@@ -7,6 +7,8 @@ public class Account {
     private String accountNumber;
     private List<Product> products;
 
+    public Account() {}
+
     public Account(String accountNumber, List<Product> products) {
         this.accountNumber = accountNumber;
         this.products = products;
