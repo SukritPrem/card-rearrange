@@ -1,0 +1,27 @@
+{
+  "accountTotal" : 1,
+  "accounts" : [ {
+    "accountNumber" : "9999999999999",
+    "products" : [ {
+      "name" : "debit-card",
+      "totalBalance" : "350.75",
+      "details" : [ {
+        "cardNumber" : "1111111111111111",
+        "balance" : "100.00",
+        "expire-date" : "2025-06-15"
+      }, {
+        "cardNumber" : "3333333333333333",
+        "balance" : "250.75",
+        "expire-date" : "2027-01-01"
+      } ]
+    }, {
+      "name" : "credit-card",
+      "totalBalance" : "500.50",
+      "details" : [ {
+        "cardNumber" : "2222222222222222",
+        "balance" : "500.50",
+        "expire-date" : "2026-12-20"
+      } ]
+    } ]
+  } ]
+}

@@ -1,0 +1,9 @@
+<Configuration>
+    <Thread>10</Thread>
+    <!--
+        MODE:
+            1 (Default) = Each input file produces an output with the same file name
+            2 = Aggregate data from all files and produce in a single output file with format 'aggregated-result_yyyyMMdd_HHmmss.json'
+    -->
+    <Mode>2</Mode>
+</Configuration>
